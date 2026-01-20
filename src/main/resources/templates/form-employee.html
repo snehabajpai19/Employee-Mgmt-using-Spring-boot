@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<xmlns:th="http://www.thymeleaf.org">
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+<h2>Employee Form</h2>
+<hr>
+<form th:action="@{/save}" method="post" th:object="${employees}" class="container" >
+<input type="hidden" th:field="*{id}">
+FirstName:<input type="text" th:field="*{first_name}" class="form-control mb-2 w-25">
+LastName:<input type="text" th:field="*{last_name}" class="form-control mb-2 w-25">
+Email:<input type="text" th:field="*{email}" class="form-control mb-2 w-25">
+<input type="submit" value="Save" class="btn btn-info btn-sm "/>
+</form>
+</body>
+</html>
